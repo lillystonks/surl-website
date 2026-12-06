@@ -1,6 +1,267 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://screenshot-url.com/</loc></url>
-  <url><loc>https://screenshot-url.com/support.html</loc></url>
-  <url><loc>https://screenshot-url.com/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://screenshot-url.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/"/>
+  </url>
+  <url><loc>https://screenshot-url.com/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/fr/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/de/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/es/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/it/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/pt-br/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/nl/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/ja/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/support.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/fr/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/it/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/pt-br/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/nl/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
+  <url><loc>https://screenshot-url.com/ja/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/privacy.html"/>
+  </url>
 </urlset>

@@ -16,14 +16,10 @@ const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
 const shot = document.getElementById("tour-shot");
 const says = document.getElementById("tour-says");
 const pane = document.getElementById("tour-pane");
-const alts = {
-  library: shot ? shot.alt : "",
-  compare: "Desktop, tablet and mobile screenshots of pngpeel.com side by side in Surl, at their true relative widths.",
-  detail: "A capture of sirsprout.com in Surl, the desktop screenshot beside its info panel with category, groups, tags and notes.",
-  assets: "Surl's Assets view for sirsprout.com: a list of the page's pictures, fonts, stylesheets and scripts with previews, sizes and devices.",
-  style: "Surl's Colours and Fonts view for gov.uk: the page's palette as swatches and its named CSS colours.",
-  fonts: "The fonts pngpeel.com uses, each drawn in its own type, with its weights and where it is used.",
-};
+// Alt texts live on the tabs (data-alt) so the translated pages carry their own.
+const firstAlt = shot ? shot.alt : "";
+// The folder the pictures are in ("../assets/shots/" on the translated pages).
+const shots = shot ? shot.getAttribute("src").replace(/[^/]*$/, "") : "assets/shots/";
 
 function select(tab, focus) {
   tabs.forEach((t) => {
@@ -34,13 +30,13 @@ function select(tab, focus) {
   if (focus) tab.focus();
   pane.setAttribute("aria-labelledby", tab.id);
   says.textContent = tab.dataset.says;
-  const src = `assets/shots/${tab.dataset.shot}.jpg`;
+  const src = `${shots}${tab.dataset.shot}.jpg`;
   if (shot.getAttribute("src") === src) return;
   shot.classList.add("fading");
   const next = new Image();
   next.onload = () => {
     shot.src = src;
-    shot.alt = alts[tab.dataset.shot] || "";
+    shot.alt = tab.dataset.alt || firstAlt;
     requestAnimationFrame(() => shot.classList.remove("fading"));
   };
   next.src = src;
@@ -60,5 +56,5 @@ tabs.forEach((tab, i) => {
 
 // Load the other tour pictures once the page is idle, so tabs switch at once.
 window.addEventListener("load", () => {
-  setTimeout(() => tabs.forEach((t) => { new Image().src = `assets/shots/${t.dataset.shot}.jpg`; }), 1500);
+  setTimeout(() => tabs.forEach((t) => { new Image().src = `${shots}${t.dataset.shot}.jpg`; }), 1500);
 });

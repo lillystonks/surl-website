@@ -20,6 +20,17 @@
   <link rel="canonical" href="https://screenshot-url.com/">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- langs:head -->
+  <link rel="alternate" hreflang="en-GB" href="https://screenshot-url.com/">
+  <link rel="alternate" hreflang="fr" href="https://screenshot-url.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://screenshot-url.com/de/">
+  <link rel="alternate" hreflang="es" href="https://screenshot-url.com/es/">
+  <link rel="alternate" hreflang="it" href="https://screenshot-url.com/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://screenshot-url.com/pt-br/">
+  <link rel="alternate" hreflang="nl" href="https://screenshot-url.com/nl/">
+  <link rel="alternate" hreflang="ja" href="https://screenshot-url.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://screenshot-url.com/">
+  <!-- /langs:head -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -38,6 +49,7 @@
         <a href="#price">Price</a>
         <a href="#questions">Questions</a>
       </nav>
+      <!-- langs:menu --><details class="langs"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>EN</span></summary><div class="langs-list"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div></details><script>(function(){var d=document.currentScript.previousElementSibling;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})();</script><!-- /langs:menu -->
       <a class="button small" href="#price">Free trial</a>
     </div>
   </header>
@@ -119,11 +131,11 @@
         </div>
         <div class="tabs" role="tablist" aria-label="Parts of Surl">
           <button role="tab" id="tab-library" aria-controls="tour-pane" aria-selected="true" data-shot="library" data-says="Give each capture a category with its own colour and symbol, put it in as many groups as you like, and add tags, notes and favourites. Search titles, sites, tags and notes.">Library</button>
-          <button role="tab" id="tab-compare" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="compare" data-says="Put desktop, tablet and mobile side by side at their true relative widths, or look at each one on its own.">Side by side</button>
-          <button role="tab" id="tab-detail" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="detail" data-says="Each capture keeps its page’s title, icon, address and description, with your category, groups, tags and notes beside it.">Details</button>
-          <button role="tab" id="tab-assets" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="assets" data-says="Every picture, SVG, video, font, stylesheet and script the page used, with a preview, its address, its size and which devices used it. Save one, or the lot.">Assets</button>
-          <button role="tab" id="tab-style" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="style" data-says="The page’s palette, the colours its CSS names, and how its headings, text and buttons are set. Copy any colour, or take the palette to your design app.">Colours</button>
-          <button role="tab" id="tab-fonts" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="fonts" data-says="Every font the page really used, drawn in its own type.">Fonts</button>
+          <button role="tab" id="tab-compare" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="compare" data-alt="Desktop, tablet and mobile screenshots of pngpeel.com side by side in Surl, at their true relative widths." data-says="Put desktop, tablet and mobile side by side at their true relative widths, or look at each one on its own.">Side by side</button>
+          <button role="tab" id="tab-detail" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="detail" data-alt="A capture of sirsprout.com in Surl, the desktop screenshot beside its info panel with category, groups, tags and notes." data-says="Each capture keeps its page’s title, icon, address and description, with your category, groups, tags and notes beside it.">Details</button>
+          <button role="tab" id="tab-assets" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="assets" data-alt="Surl's Assets view for sirsprout.com: a list of the page's pictures, fonts, stylesheets and scripts with previews, sizes and devices." data-says="Every picture, SVG, video, font, stylesheet and script the page used, with a preview, its address, its size and which devices used it. Save one, or the lot.">Assets</button>
+          <button role="tab" id="tab-style" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="style" data-alt="Surl's Colours and Fonts view for gov.uk: the page's palette as swatches and its named CSS colours." data-says="The page’s palette, the colours its CSS names, and how its headings, text and buttons are set. Copy any colour, or take the palette to your design app.">Colours</button>
+          <button role="tab" id="tab-fonts" aria-controls="tour-pane" aria-selected="false" tabindex="-1" data-shot="fonts" data-alt="The fonts pngpeel.com uses, each drawn in its own type, with its weights and where it is used." data-says="Every font the page really used, drawn in its own type.">Fonts</button>
         </div>
         <figure class="window big" id="tour-pane" role="tabpanel" aria-labelledby="tab-library">
           <img id="tour-shot" src="assets/shots/library.jpg" width="2000" height="1250" alt="The Surl library: four captured sites, each shown as desktop, tablet and phone screenshots stacked like the app's icon, with categories, groups and tags in the sidebar.">
@@ -164,7 +176,7 @@
           <p class="note">On iPhone and iPad, scheduled pages are captured when you next open Surl.</p>
         </div>
         <figure class="window">
-          <img src="assets/shots/changes.jpg" width="2000" height="1250" loading="lazy" alt="Two captures of the Met Office home page side by side, four minutes apart. Surl reports 2 parts changed and outlines the rain map, which moved, in pink.">
+          <img src="assets/shots/changes.jpg" width="2000" height="876" loading="lazy" alt="Close up in Surl's Changes view: two captures of the BBC News Technology page, three minutes apart. Surl reports 1 part changed and outlines it in pink: a Tech Life episode is now marked Unavailable.">
         </figure>
       </div>
     </section>
@@ -276,6 +288,10 @@
           <p>No. One purchase unlocks Surl on your Mac, iPhone and iPad with the same Apple Account.</p>
         </details>
         <details>
+          <summary>Is Surl in my language?</summary>
+          <p>Not yet. The app itself is in English for now, though it captures pages in any language.</p>
+        </details>
+        <details>
           <summary>Where are my screenshots kept?</summary>
           <p>On your devices, and in your own private iCloud if you leave iCloud sync on. Nobody else, including us, can see them.</p>
         </details>
@@ -296,8 +312,10 @@
       </nav>
       <p>© 2026 Surl. Made for the Mac, iPhone and iPad.</p>
     </div>
+  <!-- langs:foot --><div class="wrap foot-langs"><nav aria-label="Languages"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></nav></div><!-- /langs:foot -->
   </footer>
 
   <script src="script.js" defer></script>
+<!-- langs:hint --><script>(function(){var W={"fr": ["fr", "Cette page existe aussi en Français.", "Voir", "Fermer"], "de": ["de", "Diese Seite gibt es auch auf Deutsch.", "Anzeigen", "Schließen"], "es": ["es", "Esta página también está en Español.", "Ver", "Cerrar"], "it": ["it", "Questa pagina è anche in Italiano.", "Mostra", "Chiudi"], "pt": ["pt-br", "Esta página também está em Português.", "Ver", "Fechar"], "nl": ["nl", "Deze pagina is er ook in het Nederlands.", "Bekijken", "Sluiten"], "ja": ["ja", "このページは日本語でもご覧いただけます。", "表示する", "閉じる"]},P="";try{if(localStorage.getItem("lang-hint"))return}catch(e){}var L=navigator.languages||[navigator.language||""];for(var i=0;i<L.length;i++){var c=(L[i]||"").toLowerCase().split("-")[0];if(c==="en")return;var w=W[c];if(w){var b=document.createElement("div");b.className="lang-hint";b.lang=c;var t=document.createElement("span");t.textContent=w[1];var a=document.createElement("a");a.href="/"+w[0]+"/"+P;a.textContent=w[2];var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",w[3]);x.textContent="\u00d7";x.onclick=function(){b.remove();try{localStorage.setItem("lang-hint","1")}catch(e){}};b.append(t,a,x);document.body.prepend(b);return}}})();</script><!-- /langs:hint -->
 </body>
 </html>

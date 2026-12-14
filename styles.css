@@ -201,6 +201,23 @@ details p + p { margin-top: -8px; }
 .mail-card a { display: inline-block; margin-top: 10px; font: 800 1.4rem/1.2 var(--round); color: var(--pink); text-decoration: none; word-break: break-all; }
 .mail-card .fine { margin-top: 12px; }
 
+/* ---- our other apps (the strip above the footer; the HTML comes from ../our-apps/stamp.py) ---- */
+.apps { border-top: 1px solid var(--line); padding: clamp(48px, 7vw, 80px) 0; }
+.apps h2 { font-size: clamp(1.5rem, 3vw, 2rem); text-align: center; margin-bottom: 28px; }
+.apps-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.app-card {
+  display: flex; align-items: flex-start; gap: 16px; height: 100%; padding: 20px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 20px;
+  color: var(--ink); text-decoration: none; transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.app-card:hover { border-color: var(--pink); background: var(--raised); }
+.app-card img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+.app-words { display: grid; gap: 4px; }
+.app-words strong { font: 700 1.12rem/1.3 var(--round); }
+.app-words span { color: var(--ink-soft); font-size: 0.95rem; line-height: 1.5; }
+.app-words small { margin-top: 4px; color: var(--pink); font-size: 0.85rem; font-weight: 600; }
+@media (min-width: 860px) { .apps-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
 /* ---- footer ---- */
 .foot { border-top: 1px solid var(--line); padding: 34px 0 44px; }
 .foot-row { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
